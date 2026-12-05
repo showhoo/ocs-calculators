@@ -226,3 +226,15 @@ src/<模块名>/
 ---
 
 由 [思维接触网百科](https://www.itswe.com) 维护。发现公式或参数问题请提 issue —— 这对本库的改进最有价值。
+
+## 维护
+
+<p>
+  <a href="https://tiwa.si/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://tiwa.si/assets/brand/badge-maintained-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://tiwa.si/assets/brand/badge-maintained-light.svg">
+      <img alt="Maintained by tiwa.si" src="https://tiwa.si/assets/brand/badge-maintained-dark.svg" height="28">
+    </picture>
+  </a>
+</p>
